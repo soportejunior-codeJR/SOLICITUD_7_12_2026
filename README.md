@@ -10,6 +10,8 @@ Secciones:
 5. Datos demográficos
 6. Retención, deserción y avance en Q10
 
+Filtros por aliado (Todo JC, Visa, Empower, PriceSmart, DPS, Sin aliado) que aplican a todas las pestañas; tablas ordenables y vista de gráfico en cada tabla. La vista queda en la URL (p. ej. `#asistencia/dps`) para compartirla.
+
 Ver en línea: https://soportejunior-codeJR.github.io/SOLICITUD_7_12_2026/
 
 Solo contiene cifras agregadas, sin datos individuales de estudiantes. `data.json` tiene los mismos datos que muestra `index.html`.
