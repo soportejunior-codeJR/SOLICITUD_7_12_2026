@@ -3,7 +3,7 @@
 Sitio estático con las estadísticas generales del reporte «Solicitud 7» de Jóvenes creaTIvos 2026 (corte: 7 de diciembre de 2026).
 
 Secciones:
-1. Empresas (Visa, Empower, PriceSmart)
+1. Empresas (Visa, Empower, PriceSmart, DPS)
 2. Asistencia y estimado de asistencia a charlas
 3. Presentación de proyectos
 4. Emoflow

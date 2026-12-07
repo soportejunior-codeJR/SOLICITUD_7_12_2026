@@ -43,11 +43,13 @@
    "slug": "empresas",
    "nombre": "Empresas",
    "title": "1 · Por empresa patrocinadora — estadísticas generales",
-   "sub": "Jóvenes creaTIvos 2026 · Corte 7 de diciembre de 2026 · Visa (Bogotá), Empower (Cali), PriceSmart (Bogotá y Barranquilla)",
+   "sub": "Jóvenes creaTIvos 2026 · Corte 7 de diciembre de 2026 · Visa (Bogotá), Empower (Cali), PriceSmart (Bogotá y Barranquilla), DPS (varias ciudades)",
    "blocks": [
     {
      "sec": "Participación y retención",
-     "notes": [],
+     "notes": [
+      "DPS: el patrocinio está marcado en la columna «Pertenecen» de BD Seguimiento, que solo cubre a quienes siguen activos. En los retirados solo aparece si la columna Aliados de S Retirados lo registró (1 caso), así que la retención de DPS probablemente está sobreestimada. Un joven puede tener dos patrocinadores (p. ej. PriceSmart + DPS) y cuenta en ambas filas."
+     ],
      "hdr": [
       "Empresa",
       "Iniciaron (matriculados)",
@@ -115,12 +117,23 @@
       [
        "row",
        [
+        "DPS",
+        157,
+        156,
+        1,
+        "99%",
+        "1%"
+       ]
+      ],
+      [
+       "row",
+       [
         "Sin estas empresas",
-        490,
-        383,
-        107,
-        "78%",
-        "22%"
+        420,
+        314,
+        106,
+        "75%",
+        "25%"
        ]
       ],
       [
@@ -238,17 +251,33 @@
       [
        "row",
        [
-        "Sin estas empresas",
-        383,
-        "99,6%",
-        "316 (83%)",
+        "DPS",
+        156,
+        "99,7%",
+        "135 (87%)",
         "77,1%",
-        "198 (53%)",
+        "82 (53%)",
         "1,2",
-        "19,4",
-        "355 (94%)",
-        "357 (95%)",
-        "341 (91%)"
+        "19,3",
+        "144 (94%)",
+        "153 (99%)",
+        "143 (93%)"
+       ]
+      ],
+      [
+       "row",
+       [
+        "Sin estas empresas",
+        314,
+        "99,6%",
+        "257 (82%)",
+        "77,3%",
+        "164 (53%)",
+        "1,2",
+        "19,9",
+        "292 (95%)",
+        "290 (94%)",
+        "281 (91%)"
        ]
       ],
       [
@@ -353,14 +382,27 @@
       [
        "row",
        [
+        "DPS",
+        157,
+        "90 (57%)",
+        "67 (43%)",
+        "18,5",
+        "59 (38%)",
+        "140 (89%)",
+        "92 (59%)"
+       ]
+      ],
+      [
+       "row",
+       [
         "Sin estas empresas",
-        490,
-        "245 (50%)",
-        "243 (50%)",
-        "19,2",
-        "209 (43%)",
-        "208 (42%)",
-        "184 (38%)"
+        420,
+        "203 (48%)",
+        "215 (51%)",
+        "19,1",
+        "184 (44%)",
+        "146 (35%)",
+        "145 (35%)"
        ]
       ],
       [
@@ -456,13 +498,25 @@
       [
        "row",
        [
+        "DPS",
+        149,
+        "21%",
+        "29%",
+        145,
+        "38%",
+        "46%"
+       ]
+      ],
+      [
+       "row",
+       [
         "Sin estas empresas",
-        343,
+        279,
         "18%",
-        "27%",
-        342,
-        "36%",
-        "49%"
+        "26%",
+        279,
+        "33%",
+        "48%"
        ]
       ],
       [
@@ -533,6 +587,61 @@
         19,
         "81%",
         "19%"
+       ]
+      ],
+      [
+       "row",
+       [
+        "DPS · Barranquilla",
+        22,
+        22,
+        0,
+        "100%",
+        "0%"
+       ]
+      ],
+      [
+       "row",
+       [
+        "DPS · Bogotá",
+        35,
+        35,
+        0,
+        "100%",
+        "0%"
+       ]
+      ],
+      [
+       "row",
+       [
+        "DPS · Cali",
+        33,
+        33,
+        0,
+        "100%",
+        "0%"
+       ]
+      ],
+      [
+       "row",
+       [
+        "DPS · Cartagena",
+        41,
+        40,
+        1,
+        "98%",
+        "2%"
+       ]
+      ],
+      [
+       "row",
+       [
+        "DPS · Medellín",
+        26,
+        26,
+        0,
+        "100%",
+        "0%"
        ]
       ]
      ]
@@ -2335,14 +2444,28 @@
       [
        "row",
        [
+        "DPS",
+        154,
+        "137 (89%)",
+        95,
+        42,
+        116,
+        7,
+        10,
+        0
+       ]
+      ],
+      [
+       "row",
+       [
         "Sin estas empresas",
-        376,
-        "343 (91%)",
-        211,
-        132,
-        277,
-        12,
-        21,
+        308,
+        "284 (92%)",
+        171,
+        113,
+        227,
+        8,
+        16,
         0
        ]
       ],
@@ -3132,15 +3255,29 @@
       [
        "row",
        [
+        "DPS",
+        154,
+        "19,3",
+        "62,4%",
+        "4 (3%)",
+        "27 (18%)",
+        "44 (29%)",
+        "79 (51%)",
+        "47 (31%)"
+       ]
+      ],
+      [
+       "row",
+       [
         "Sin estas empresas",
-        376,
-        "19,4",
-        "62,7%",
-        "7 (2%)",
-        "62 (16%)",
-        "107 (28%)",
-        "200 (53%)",
-        "108 (29%)"
+        308,
+        "19,9",
+        "64,3%",
+        "5 (2%)",
+        "44 (14%)",
+        "87 (28%)",
+        "172 (56%)",
+        "87 (28%)"
        ]
       ],
       [
@@ -5391,7 +5528,9 @@
     },
     {
      "sec": "Retención y deserción · por empresa patrocinadora",
-     "notes": [],
+     "notes": [
+      "DPS: la retención probablemente está sobreestimada, porque el patrocinio DPS casi solo está registrado para quienes siguen activos (ver pestaña 1 Empresas)."
+     ],
      "hdr": [
       "Empresa",
       "Iniciaron (matriculados)",
@@ -5459,12 +5598,23 @@
       [
        "row",
        [
+        "DPS",
+        157,
+        156,
+        1,
+        "99%",
+        "1%"
+       ]
+      ],
+      [
+       "row",
+       [
         "Sin estas empresas",
-        490,
-        383,
-        107,
-        "78%",
-        "22%"
+        420,
+        314,
+        106,
+        "75%",
+        "25%"
        ]
       ],
       [
@@ -6374,6 +6524,6 @@
   "BD Seguimiento de Monitorias JC 2026: asistencia por sesión, charlas, presenciales, Emoflow semanal, proyecto, encuesta final y testimonio (lo registrado por los monitores).",
   "Q10: avance por curso desde Supabase (enrollments, incluye retirados; h2test como respaldo) y tipo oficial de salida desde la pestaña Retirados (Cancelado / Aplazado).",
   "Formularios: Diagnóstico de ingreso, Encuesta final 2026 e Inscripción de proyecto.",
-  "Empresas: lista auditada de balance de género (Visa, PriceSmart) + columna «Pertenecen» de Seguimiento + Supabase (Empower no tiene lista auditada)."
+  "Empresas: lista auditada de balance de género (Visa, PriceSmart) + columna «Pertenecen» de Seguimiento + Supabase (Empower y DPS no tienen lista auditada; DPS en retirados sale de la columna Aliados de S Retirados)."
  ]
 }
